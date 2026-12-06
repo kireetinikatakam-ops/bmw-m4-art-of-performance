@@ -94,9 +94,6 @@ One variant only: **BMW M4 Competition Coupé with M xDrive (G82 LCI, 2025+)**. 
 
 The live demo runs on Vercel. Either import the repo (framework preset: Vite, build `npm run build`, output `dist`) or deploy the single-file `index-standalone.html`, which has the model embedded and needs no extra files. Add `public/models/bmw-m4.glb` before building, since it is not in the repo.
 
-## Deploy to Netlify
-
-`netlify.toml` is included: build command `npm run build`, publish directory `dist`. Connect the repo, or run `npm run build` and drag `dist/` into Netlify. Remember to add `public/models/bmw-m4.glb` before building, since it is not in the repo.
 
 ## Credits
 
