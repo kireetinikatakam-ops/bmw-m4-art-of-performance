@@ -9,7 +9,7 @@ A cinematic, scroll-driven 3D showcase of the BMW M4 Competition. A real GLB mod
 ![Tailwind](https://img.shields.io/badge/Tailwind-3-38bdf8?logo=tailwindcss&logoColor=white)
 ![License](https://img.shields.io/badge/code-MIT-blue)
 
-**Live demo:** https://YOUR-SITE.netlify.app
+**Live demo:** https://index-standalone-pink.vercel.app/
 
 <!-- Add a screenshot or GIF of the live site here: docs/preview.png -->
 
@@ -89,6 +89,10 @@ src/
 ## Specifications used
 
 One variant only: **BMW M4 Competition Coupé with M xDrive (G82 LCI, 2025+)**. S58 3.0 L inline-6, 390 kW / 530 hp, 650 Nm, 0–100 km/h in 3.5 s, 250 km/h limited (290 km/h with M Driver's Package). Source: BMW Group PressClub.
+
+## Deploy to Vercel
+
+The live demo runs on Vercel. Either import the repo (framework preset: Vite, build `npm run build`, output `dist`) or deploy the single-file `index-standalone.html`, which has the model embedded and needs no extra files. Add `public/models/bmw-m4.glb` before building, since it is not in the repo.
 
 ## Deploy to Netlify
 
